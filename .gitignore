@@ -24,6 +24,14 @@ Assets/_Recovery/
 *.opendb
 *.VC.db
 sysinfo.txt
+!src/KasiStreetFootball.Backend.sln
+!src/**/*.csproj
+!tests/**/*.csproj
+**/bin/
+**/obj/
+**/TestResults/
+.env
+!.env.example
 
 # Operating system files
 .DS_Store

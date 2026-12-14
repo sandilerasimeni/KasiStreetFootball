@@ -1,0 +1,16 @@
+.git
+.vs
+**/bin
+**/obj
+Library
+Logs
+Temp
+UserSettings
+Assets
+ProjectSettings
+Packages
+tests
+*.csproj
+!src/**/*.csproj
+*.sln
+*.slnx
